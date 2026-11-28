@@ -1,56 +1,56 @@
 {
   "entity": "body",
   "coherence": {
-    "timing": 0.7237243910310006,
-    "intensity": 0.6430650436483006,
-    "texture": 0.5348532620925806
+    "timing": 0.7293552175073916,
+    "intensity": 0.6507030629939556,
+    "texture": 0.5451841115113384
   },
   "signature": {
-    "mean_interval": 0.8738201210473743,
-    "mean_intensity": 0.5840825266836491,
-    "var_interval": 0.0025566660034278504,
-    "var_intensity": 0.008476600755791626
+    "mean_interval": 0.8712014342693938,
+    "mean_intensity": 0.5872842817544062,
+    "var_interval": 0.0025291585865682216,
+    "var_intensity": 0.008937537412145294
   },
   "recent_tail": [
     {
       "beat": 54,
-      "interval": 0.9224,
-      "intensity": 0.5507,
-      "noise": 0.015
-    },
-    {
-      "beat": 55,
-      "interval": 0.926,
-      "intensity": 0.5442,
-      "noise": -0.0051
-    },
-    {
-      "beat": 56,
-      "interval": 0.9305,
-      "intensity": 0.5442,
+      "interval": 0.9106,
+      "intensity": 0.5527,
       "noise": -0.0117
     },
     {
+      "beat": 55,
+      "interval": 0.904,
+      "intensity": 0.5554,
+      "noise": -0.0154
+    },
+    {
+      "beat": 56,
+      "interval": 0.8958,
+      "intensity": 0.5545,
+      "noise": 0.0203
+    },
+    {
       "beat": 57,
-      "interval": 0.7167,
-      "intensity": 1.0,
-      "noise": 0.1053
+      "interval": 0.892,
+      "intensity": 0.5581,
+      "noise": 0.0065
     },
     {
       "beat": 58,
-      "interval": 0.7568,
-      "intensity": 0.8185,
-      "noise": 0.2798
+      "interval": 0.9094,
+      "intensity": 0.5542,
+      "noise": -0.0098
     },
     {
       "beat": 59,
-      "interval": 0.8727,
-      "intensity": 0.6334,
-      "noise": 0.0615
+      "interval": 0.7511,
+      "intensity": 0.8468,
+      "noise": -0.1779
     }
   ],
-  "developmental_age": 157,
-  "total_bursts": 318,
-  "sessions": 157,
-  "last_developed_day": 255
+  "developmental_age": 158,
+  "total_bursts": 326,
+  "sessions": 158,
+  "last_developed_day": 256
 }

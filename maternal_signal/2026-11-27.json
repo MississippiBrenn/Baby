@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "fetched_at": "2026-11-28T18:30:03.164032+00:00",
+  "heart_rate": {
+    "min": 55.0,
+    "max": 132.0,
+    "mean": 76.07440302406343,
+    "samples": 32539
+  },
+  "hrv": {
+    "mean_ms": 30.4396694214876,
+    "samples": 121
+  },
+  "resting_hr": 68.0,
+  "steps": 4543.0,
+  "active_minutes": 4.0,
+  "sleep": {
+    "minutes_asleep": 568,
+    "minutes_awake": 53,
+    "stages": {
+      "AWAKE": 53,
+      "LIGHT": 319,
+      "DEEP": 93,
+      "REM": 156
+    }
+  },
+  "notes": null
+}
