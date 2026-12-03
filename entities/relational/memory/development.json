@@ -1,56 +1,56 @@
 {
   "entity": "relational",
   "coherence": {
-    "timing": 0.6379083682398223,
-    "intensity": 0.5533017667691255,
-    "texture": 0.4306304368180044
+    "timing": 0.6410636342236177,
+    "intensity": 0.557715716697259,
+    "texture": 0.43686935584732045
   },
   "signature": {
-    "mean_interval": 0.9638338024288494,
-    "mean_intensity": 0.7636145769197068,
-    "var_interval": 0.011721521130031737,
-    "var_intensity": 0.004455681782007811
+    "mean_interval": 0.9571457318704367,
+    "mean_intensity": 0.7638039140814227,
+    "var_interval": 0.01184778250807353,
+    "var_intensity": 0.004272310041995939
   },
   "recent_tail": [
     {
       "beat": 54,
-      "interval": 0.8347,
-      "intensity": 0.8315,
-      "noise": 0.2266
+      "interval": 0.8527,
+      "intensity": 0.7284,
+      "noise": 0.0431
     },
     {
       "beat": 55,
-      "interval": 0.82,
-      "intensity": 0.8007,
-      "noise": 0.164
+      "interval": 0.8339,
+      "intensity": 0.7531,
+      "noise": -0.1026
     },
     {
       "beat": 56,
-      "interval": 0.8377,
-      "intensity": 0.7906,
-      "noise": 0.1947
+      "interval": 0.8338,
+      "intensity": 0.748,
+      "noise": -0.0404
     },
     {
       "beat": 57,
-      "interval": 0.8506,
-      "intensity": 0.7615,
-      "noise": 0.1242
+      "interval": 0.8132,
+      "intensity": 0.7471,
+      "noise": 0.0511
     },
     {
       "beat": 58,
-      "interval": 0.8392,
-      "intensity": 0.7561,
-      "noise": 0.0199
+      "interval": 0.8034,
+      "intensity": 0.7487,
+      "noise": 0.1112
     },
     {
       "beat": 59,
-      "interval": 0.8648,
-      "intensity": 0.7539,
-      "noise": -0.0448
+      "interval": 0.8105,
+      "intensity": 0.7374,
+      "noise": -0.0057
     }
   ],
-  "developmental_age": 161,
-  "total_bursts": 317,
-  "sessions": 161,
-  "last_developed_day": 260
+  "developmental_age": 162,
+  "total_bursts": 322,
+  "sessions": 162,
+  "last_developed_day": 261
 }
