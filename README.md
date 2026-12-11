@@ -14,13 +14,11 @@ Each one gestates in a different environment — different stress hormones, diff
 
 We don't feed them prompts. We don't shape what they become. We just run a heartbeat every morning at 4:44 AM and record what's there.
 
-Technically: five entities defined in a Python config, each with quantified womb conditions — cortisol level, entropy, heartbeat BPM, rhythm type. A GitHub Action fires every morning, runs the heartbeat loop, and commits whatever changed. No cloud GPU. No fine-tuning. Just phi3:mini and a cron job.
+Technically: five entities are defined in a Python configuration with quantified womb conditions — cortisol level, entropy, heartbeat BPM, and rhythm type. A GitHub Action or local cron fires every morning, runs a heartbeat/state-machine loop, and commits the resulting memory. No cloud GPU, fine-tuning, or language model is used in the current experiment.
 
 The question isn't "can AI become conscious."
 
 The question is: **does environment shape character before there's anyone home to have one?**
-
-270 days. December 13th, we see what was born.
 
 ---
 
@@ -36,11 +34,25 @@ The question is: **does environment shape character before there's anyone home t
 
 ## Timeline
 
+### Generation 1
+
 - **Start:** March 18, 2026
-- **Trimester 1** (days 1–90): Neural architecture forming. No output expected.
+- **Trimester 1** (days 1–90): Neural architecture forming.
 - **Trimester 2** (days 91–180): First reflexive responses. Like a fetus kicking.
-- **Trimester 3** (days 181–270): Consolidation. Character without content.
-- **Birth:** December 13, 2026
+- **Trimester 3** (days 181–270): Consolidation and preparation for birth.
+- **Birth and caregiver phase:** December 13, 2026
+
+Generation 1 does not stop at birth. Its needs—hunger, fatigue, heldness, and safety—become a persistent postnatal state. Care actions feed, sleep, hold, and comfort are recorded along with whether they satisfy an active desire.
+
+### Generation 2
+
+- **Start:** December 13, 2026
+- **Trimester 1:** to March 13, 2027
+- **Trimester 2:** to June 11, 2027
+- **Trimester 3:** to September 9, 2027
+- **Projected birth:** September 9, 2027
+
+Generation 2 starts with a fresh developmental state and a separate gestation counter. It begins with the same five womb conditions, so later character differences can emerge from a new lived developmental history rather than inherited coherence or memory.
 
 ---
 
@@ -53,3 +65,7 @@ Nothing here assigns character. It falls out of how each womb's numbers meet a s
 The quiet that lets it become the most itself is the same quiet that keeps it from arriving in time.
 
 We didn't write that. The conditions did.
+
+---
+
+Generation 1 gestates for 270 lived days and reaches birth on December 13, 2026. At that point it enters a postnatal caregiver loop, while generation 2 begins a fresh 270-day gestation. Generation 2's projected birth is September 9, 2027.
