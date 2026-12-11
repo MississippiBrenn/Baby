@@ -61,10 +61,10 @@ def load_signal(target_date: date = None) -> dict | None:
 
     for age, sig in available:                       # 1. freshest real heartbeat
         if age <= RICH_MAX_AGE_DAYS and _has_heartbeat(sig):
-            return sig
+            return _with_heartbeat_fallback(sig, available, target_date)
     for age, sig in available:                       # 2. freshest anything recent
         if age <= SIGNAL_MAX_AGE_DAYS:
-            return sig
+            return _with_heartbeat_fallback(sig, available, target_date)
     return None                                      # 3. nothing usable
 
 
@@ -157,3 +157,64 @@ def metabolize(rhythm_type: str, drivers: dict, beat_index: int) -> dict:
         }
 
     return {"bpm_factor": 1.0, "intensity_offset": 0.0, "noise_offset": 0.0}
+
+
+def _heart_rate_mean(signal: dict) -> float | None:
+    hr = (signal or {}).get("heart_rate") or {}
+    return hr.get("mean") if (hr.get("samples") or 0) > 0 else None
+
+
+def _hrv_mean(signal: dict) -> float | None:
+    hrv = (signal or {}).get("hrv") or {}
+    return hrv.get("mean_ms") if (hrv.get("samples") or 0) > 0 else None
+
+
+def _resting_hr(signal: dict) -> float | None:
+    value = (signal or {}).get("resting_hr")
+    return value if isinstance(value, (int, float)) else None
+
+
+def _with_heartbeat_fallback(selected: dict, available: list[tuple[int, dict]], target_date: date) -> dict:
+    """Fill missing heart metrics from the freshest matching previous day.
+
+    The returned signal remains a snapshot of the selected day, while provenance
+    records exactly which metric came from which earlier day. No heartbeat means
+    heart-derived drivers stay neutral downstream.
+    """
+    result = json.loads(json.dumps(selected))
+    result["requested_date"] = target_date.isoformat()
+    result["fallback"] = {"heart_rate": None, "hrv": None, "resting_hr": None}
+
+    if _heart_rate_mean(result) is None:
+        for age, candidate in available:
+            if age <= RICH_MAX_AGE_DAYS:
+                mean = _heart_rate_mean(candidate)
+                if mean is not None:
+                    result["heart_rate"] = json.loads(json.dumps(candidate["heart_rate"]))
+                    result["fallback"]["heart_rate"] = candidate.get("date")
+                    break
+
+    if _hrv_mean(result) is None:
+        for age, candidate in available:
+            if age <= RICH_MAX_AGE_DAYS:
+                mean = _hrv_mean(candidate)
+                if mean is not None:
+                    result["hrv"] = json.loads(json.dumps(candidate["hrv"]))
+                    result["fallback"]["hrv"] = candidate.get("date")
+                    break
+
+    if _resting_hr(result) is None:
+        for age, candidate in available:
+            if age <= RICH_MAX_AGE_DAYS:
+                value = _resting_hr(candidate)
+                if value is not None:
+                    result["resting_hr"] = value
+                    result["fallback"]["resting_hr"] = candidate.get("date")
+                    break
+
+    mean = _heart_rate_mean(result)
+    result["heartbeat_source_date"] = (
+        result["fallback"]["heart_rate"] or result.get("date")
+        if mean is not None else None
+    )
+    return result

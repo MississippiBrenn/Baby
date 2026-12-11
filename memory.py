@@ -39,13 +39,13 @@ def _episodic_dir(entity: str) -> Path:
     return d
 
 
-def write_episodic(entity: str, content: dict, tags: list[str] = None):
+def write_episodic(entity: str, content: dict, tags: list[str] = None, gestation_day: int = None):
     """
     Write one memory entry to an entity's episodic memory.
     Each entry is a separate JSON file, timestamped.
     """
     now = datetime.now()
-    day = get_gestation_day()
+    day = gestation_day if gestation_day is not None else get_gestation_day()
 
     entry = {
         "timestamp": now.isoformat(),

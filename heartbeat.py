@@ -92,7 +92,7 @@ def generate_pulse(beat_index: int, bpm: int, rhythm_type: str,
     }
 
 
-def run_heartbeat(entity_name: str):
+def run_heartbeat(entity_name: str, generation: int = 1, gestation_day: int | None = None):
     """Run one heartbeat session for an entity. 60 pulses."""
     if entity_name not in ENTITIES:
         print(f"Unknown entity: {entity_name}")
@@ -100,14 +100,14 @@ def run_heartbeat(entity_name: str):
         return
 
     womb = ENTITIES[entity_name]
-    day = get_gestation_day()
+    day = gestation_day if gestation_day is not None else get_gestation_day()
     trimester = get_trimester(day)
 
     signal = load_signal()
     drivers = derive_drivers(signal)
 
     # --- Developmental state (the slow loop) ---
-    state = load_state(entity_name)
+    state = load_state(entity_name, generation)
     dev_day = dev_day_of(state)              # the developmental day this run realizes
     rate = burst_rate(entity_name, dev_day)  # how often spontaneous bursts fire today
     coherence = state["coherence"]           # how much the entity references itself yet
@@ -190,8 +190,10 @@ def run_heartbeat(entity_name: str):
             "bursts": bursts_today,
             "maternal_drivers": drivers,
             "maternal_signal_date": signal.get("date") if signal else None,
+            "generation": generation,
         },
-        tags=["heartbeat", f"trimester_{trimester}", f"day_{day}"],
+        tags=["heartbeat", f"generation_{generation}", f"trimester_{trimester}", f"day_{day}"],
+        gestation_day=day,
     )
 
     # Slow loop: advance developmental state — but ONLY now that the pulses
@@ -199,7 +201,7 @@ def run_heartbeat(entity_name: str):
     # or not at all; a half-failed run skips the day rather than phantom-
     # advancing the entity. develop() is idempotent on the calendar day.
     develop(state, entity_name, day, pulses, bursts_today)
-    save_state(entity_name, state)
+    save_state(entity_name, state, generation)
 
     print()
     print(f"  {len(pulses)} pulses recorded to memory. "

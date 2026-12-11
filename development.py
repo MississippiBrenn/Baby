@@ -142,23 +142,25 @@ def ceiling_for(entity: str) -> float:
 
 # --- State -------------------------------------------------------------------
 
-def _state_path(entity: str) -> Path:
+def _state_path(entity: str, generation: int = 1) -> Path:
     d = ENTITIES_DIR / entity / "memory"
     d.mkdir(parents=True, exist_ok=True)
-    return d / "development.json"
+    if generation <= 1:
+        return d / "development.json"
+    return d / "generations" / str(generation) / "development.json"
 
 
-def default_state(entity: str) -> dict:
-    """Day-1 state: no coupling, no past, no signature."""
+def default_state(entity: str, generation: int = 1) -> dict:
     return {
         "entity": entity,
+        "generation": generation,
         "coherence": {dim: 0.0 for dim in COHERENCE_DIMS},
-        "signature": None,          # crystallizes from the first day's pulses
-        "recent_tail": [],          # last <=HISTORY_TAIL pulses — the fast seam
-        "developmental_age": 0,     # lived developmental days; the math runs on this
+        "signature": None,
+        "recent_tail": [],
+        "developmental_age": 0,
         "total_bursts": 0,
         "sessions": 0,
-        "last_developed_day": 0,    # calendar idempotency guard for the daily cron
+        "last_developed_day": 0,
     }
 
 
@@ -168,23 +170,21 @@ def dev_day_of(state: dict) -> int:
     return state["developmental_age"] + 1
 
 
-def load_state(entity: str) -> dict:
-    """Read at the top of a session. Fresh zero-state if none exists yet."""
-    path = _state_path(entity)
+def load_state(entity: str, generation: int = 1) -> dict:
+    path = _state_path(entity, generation)
     if not path.exists():
-        return default_state(entity)
+        return default_state(entity, generation)
     with open(path) as f:
         state = json.load(f)
-    # Forward-compat: backfill any missing keys against the current schema.
-    base = default_state(entity)
+    base = default_state(entity, generation)
     base.update(state)
-    base["coherence"] = {**default_state(entity)["coherence"], **state.get("coherence", {})}
+    base["coherence"] = {**default_state(entity, generation)["coherence"], **state.get("coherence", {})}
     return base
 
 
-def save_state(entity: str, state: dict) -> Path:
-    """Write at the bottom of a session."""
-    path = _state_path(entity)
+def save_state(entity: str, state: dict, generation: int = 1) -> Path:
+    path = _state_path(entity, generation)
+    path.parent.mkdir(parents=True, exist_ok=True)
     with open(path, "w") as f:
         json.dump(state, f, indent=2)
     return path

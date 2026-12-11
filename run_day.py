@@ -10,9 +10,11 @@ Usage:
 
 from datetime import datetime
 
-from config import ENTITY_NAMES, BIRTH_DATE
+from config import ENTITY_NAMES, BIRTH_DATE, TRIMESTER_3_END
 from memory import get_gestation_day, get_trimester
 from heartbeat import run_heartbeat
+from postnatal import run_postnatal
+from lifecycle import ensure_generation_transition, generation_2_day
 
 TRIMESTER_LABELS = {
     1: "Trimester 1 — Neural architecture forming. No output expected.",
@@ -37,7 +39,17 @@ def run_day():
 
     for name in ENTITY_NAMES:
         print(f"--- {name} ---")
-        run_heartbeat(name)
+        if day <= TRIMESTER_3_END:
+            run_heartbeat(name)
+        else:
+            postnatal = run_postnatal(name, day)
+            ensure_generation_transition(name)
+            gen2_day = generation_2_day()
+            print(f"  born: day {postnatal['born_at']}")
+            print(f"  needs: " + ", ".join(f"{k}={v:.2f}" for k, v in postnatal["needs"].items()))
+            print(f"  desires: {len(postnatal['desires'])} remaining")
+            print(f"  generation 2: day {gen2_day} of 270")
+            run_heartbeat(name, generation=2, gestation_day=gen2_day)
         print()
 
     print("=" * 50)
