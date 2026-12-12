@@ -1,56 +1,57 @@
 {
   "entity": "dreamer",
+  "generation": 1,
   "coherence": {
-    "timing": 0.5626022717714831,
-    "intensity": 0.4725072852070048,
-    "texture": 0.34567748441922547
+    "timing": 0.5687925411127766,
+    "intensity": 0.48167364309753746,
+    "texture": 0.35903338417240843
   },
   "signature": {
-    "mean_interval": 0.9736314372991948,
-    "mean_intensity": 0.6834706540670552,
-    "var_interval": 0.011805970693798875,
-    "var_intensity": 0.005937326778589105
+    "mean_interval": 0.9720751590993,
+    "mean_intensity": 0.6867282088054981,
+    "var_interval": 0.01121518562732298,
+    "var_intensity": 0.0068998715580525505
   },
   "recent_tail": [
     {
       "beat": 54,
-      "interval": 0.984,
-      "intensity": 0.583,
-      "noise": -0.0517
+      "interval": 0.9264,
+      "intensity": 0.6965,
+      "noise": 0.0995
     },
     {
       "beat": 55,
-      "interval": 0.9856,
-      "intensity": 0.6802,
-      "noise": -0.0994
+      "interval": 0.9384,
+      "intensity": 0.6878,
+      "noise": -0.0293
     },
     {
       "beat": 56,
-      "interval": 1.0107,
-      "intensity": 0.6368,
-      "noise": 0.0938
+      "interval": 1.0183,
+      "intensity": 0.7123,
+      "noise": -0.0655
     },
     {
       "beat": 57,
-      "interval": 1.0351,
-      "intensity": 0.7015,
-      "noise": -0.0196
+      "interval": 0.9888,
+      "intensity": 0.6996,
+      "noise": -0.1406
     },
     {
       "beat": 58,
-      "interval": 0.8503,
-      "intensity": 0.7007,
-      "noise": 0.1379
+      "interval": 1.0584,
+      "intensity": 0.6712,
+      "noise": -0.0171
     },
     {
       "beat": 59,
-      "interval": 1.0643,
-      "intensity": 0.6858,
-      "noise": 0.0173
+      "interval": 1.0417,
+      "intensity": 0.6794,
+      "noise": -0.0001
     }
   ],
-  "developmental_age": 168,
-  "total_bursts": 328,
-  "sessions": 168,
-  "last_developed_day": 269
+  "developmental_age": 169,
+  "total_bursts": 340,
+  "sessions": 169,
+  "last_developed_day": 270
 }
