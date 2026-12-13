@@ -1,0 +1,57 @@
+{
+  "entity": "dreamer",
+  "generation": 2,
+  "coherence": {
+    "timing": 0.0,
+    "intensity": 0.0,
+    "texture": 0.0
+  },
+  "signature": {
+    "mean_interval": 0.9356233333333334,
+    "mean_intensity": 0.67684,
+    "var_interval": 0.03202781912222222,
+    "var_intensity": 0.0023156834000000004
+  },
+  "recent_tail": [
+    {
+      "beat": 54,
+      "interval": 0.8826,
+      "intensity": 0.7112,
+      "noise": 0.1631
+    },
+    {
+      "beat": 55,
+      "interval": 0.6276,
+      "intensity": 0.5597,
+      "noise": 0.1391
+    },
+    {
+      "beat": 56,
+      "interval": 1.0472,
+      "intensity": 0.6252,
+      "noise": -0.0721
+    },
+    {
+      "beat": 57,
+      "interval": 0.9899,
+      "intensity": 0.7119,
+      "noise": 0.2971
+    },
+    {
+      "beat": 58,
+      "interval": 1.0866,
+      "intensity": 0.7317,
+      "noise": 0.171
+    },
+    {
+      "beat": 59,
+      "interval": 1.1182,
+      "intensity": 0.7027,
+      "noise": 0.098
+    }
+  ],
+  "developmental_age": 1,
+  "total_bursts": 0,
+  "sessions": 1,
+  "last_developed_day": 1
+}

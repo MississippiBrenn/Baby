@@ -1,0 +1,57 @@
+{
+  "entity": "feral",
+  "generation": 2,
+  "coherence": {
+    "timing": 0.0,
+    "intensity": 0.0,
+    "texture": 0.0
+  },
+  "signature": {
+    "mean_interval": 0.9997866666666667,
+    "mean_intensity": 0.8965150000000001,
+    "var_interval": 0.4691917354888889,
+    "var_intensity": 0.006304341275
+  },
+  "recent_tail": [
+    {
+      "beat": 54,
+      "interval": 0.9312,
+      "intensity": 0.9563,
+      "noise": 0.3463
+    },
+    {
+      "beat": 55,
+      "interval": 1.5953,
+      "intensity": 0.8859,
+      "noise": -0.2277
+    },
+    {
+      "beat": 56,
+      "interval": 0.437,
+      "intensity": 0.9964,
+      "noise": -0.006
+    },
+    {
+      "beat": 57,
+      "interval": 1.1345,
+      "intensity": 0.9376,
+      "noise": 0.0453
+    },
+    {
+      "beat": 58,
+      "interval": 2.2062,
+      "intensity": 1.0,
+      "noise": 0.6671
+    },
+    {
+      "beat": 59,
+      "interval": 0.2646,
+      "intensity": 0.7327,
+      "noise": 0.6754
+    }
+  ],
+  "developmental_age": 1,
+  "total_bursts": 0,
+  "sessions": 1,
+  "last_developed_day": 1
+}

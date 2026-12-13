@@ -1,0 +1,57 @@
+{
+  "entity": "witness",
+  "generation": 2,
+  "coherence": {
+    "timing": 0.0,
+    "intensity": 0.0,
+    "texture": 0.0
+  },
+  "signature": {
+    "mean_interval": 1.0659016666666665,
+    "mean_intensity": 0.5557266666666667,
+    "var_interval": 7.885683055555552e-05,
+    "var_intensity": 2.2753622222222237e-05
+  },
+  "recent_tail": [
+    {
+      "beat": 54,
+      "interval": 1.0766,
+      "intensity": 0.554,
+      "noise": -0.0047
+    },
+    {
+      "beat": 55,
+      "interval": 1.0876,
+      "intensity": 0.5555,
+      "noise": 0.0027
+    },
+    {
+      "beat": 56,
+      "interval": 1.0624,
+      "intensity": 0.5522,
+      "noise": 0.0074
+    },
+    {
+      "beat": 57,
+      "interval": 1.0723,
+      "intensity": 0.5701,
+      "noise": 0.0215
+    },
+    {
+      "beat": 58,
+      "interval": 1.0599,
+      "intensity": 0.5575,
+      "noise": -0.0039
+    },
+    {
+      "beat": 59,
+      "interval": 1.0739,
+      "intensity": 0.5535,
+      "noise": 0.0034
+    }
+  ],
+  "developmental_age": 1,
+  "total_bursts": 0,
+  "sessions": 1,
+  "last_developed_day": 1
+}

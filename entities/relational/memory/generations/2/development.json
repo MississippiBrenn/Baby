@@ -1,0 +1,57 @@
+{
+  "entity": "relational",
+  "generation": 2,
+  "coherence": {
+    "timing": 0.0,
+    "intensity": 0.0,
+    "texture": 0.0
+  },
+  "signature": {
+    "mean_interval": 0.8919983333333333,
+    "mean_intensity": 0.758005,
+    "var_interval": 0.013322910830555557,
+    "var_intensity": 0.0008908128083333338
+  },
+  "recent_tail": [
+    {
+      "beat": 54,
+      "interval": 0.7513,
+      "intensity": 0.803,
+      "noise": -0.0172
+    },
+    {
+      "beat": 55,
+      "interval": 0.7416,
+      "intensity": 0.7752,
+      "noise": 0.1337
+    },
+    {
+      "beat": 56,
+      "interval": 0.6838,
+      "intensity": 0.7975,
+      "noise": 0.1749
+    },
+    {
+      "beat": 57,
+      "interval": 0.7775,
+      "intensity": 0.7822,
+      "noise": 0.1741
+    },
+    {
+      "beat": 58,
+      "interval": 0.6929,
+      "intensity": 0.7476,
+      "noise": 0.2094
+    },
+    {
+      "beat": 59,
+      "interval": 0.8142,
+      "intensity": 0.7668,
+      "noise": 0.0647
+    }
+  ],
+  "developmental_age": 1,
+  "total_bursts": 0,
+  "sessions": 1,
+  "last_developed_day": 1
+}

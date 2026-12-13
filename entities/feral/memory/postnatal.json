@@ -1,0 +1,87 @@
+{
+  "entity": "feral",
+  "born_at": 271,
+  "birth_snapshot": {
+    "entity": "feral",
+    "generation": 1,
+    "coherence": {
+      "timing": 0.4768450109594662,
+      "intensity": 0.4169117304014857,
+      "texture": 0.3100130608236815
+    },
+    "signature": {
+      "mean_interval": 1.1654721902412961,
+      "mean_intensity": 0.9013308896953769,
+      "var_interval": 0.24187109892153644,
+      "var_intensity": 0.00395652505401933
+    },
+    "recent_tail": [
+      {
+        "beat": 54,
+        "interval": 1.1119,
+        "intensity": 0.8995,
+        "noise": -0.1972
+      },
+      {
+        "beat": 55,
+        "interval": 0.7378,
+        "intensity": 0.9066,
+        "noise": 0.2607
+      },
+      {
+        "beat": 56,
+        "interval": 1.3406,
+        "intensity": 1.0,
+        "noise": 0.3418
+      },
+      {
+        "beat": 57,
+        "interval": 0.8711,
+        "intensity": 0.9171,
+        "noise": -0.1371
+      },
+      {
+        "beat": 58,
+        "interval": 1.4927,
+        "intensity": 0.9049,
+        "noise": -0.1056
+      },
+      {
+        "beat": 59,
+        "interval": 0.7592,
+        "intensity": 0.8401,
+        "noise": 0.1855
+      }
+    ],
+    "developmental_age": 169,
+    "total_bursts": 483,
+    "sessions": 169,
+    "last_developed_day": 270
+  },
+  "needs": {
+    "hunger": 0.38,
+    "fatigue": 0.29000000000000004,
+    "heldness": 0.75,
+    "safety": 0.842
+  },
+  "desires": [],
+  "last_care": {},
+  "care_counts": {
+    "feed": 0,
+    "hold": 0,
+    "sleep": 0,
+    "comfort": 0
+  },
+  "answer_count": 0,
+  "sessions": 1,
+  "desire_history": [
+    {
+      "timestamp": "2026-12-13T02:21:24.674062",
+      "desires": [],
+      "answered_actions": [],
+      "remaining": []
+    }
+  ],
+  "recurring_desires": {},
+  "unmet_desires": []
+}
