@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-12-14T02:12:04.565619",
+  "gestation_day": 272,
+  "trimester": 0,
+  "tags": [
+    "postnatal",
+    "desires",
+    "care",
+    "day_272"
+  ],
+  "content": {
+    "type": "postnatal_care",
+    "gestation_day_at_birth": 271,
+    "needs": {
+      "hunger": 0.56,
+      "fatigue": 0.43000000000000005,
+      "heldness": 0.65,
+      "safety": 0.8346399999999999
+    },
+    "desires_before": [],
+    "care_responses": [],
+    "desires_remaining": [],
+    "care_counts": {
+      "feed": 0,
+      "hold": 0,
+      "sleep": 0,
+      "comfort": 0
+    }
+  }
+}

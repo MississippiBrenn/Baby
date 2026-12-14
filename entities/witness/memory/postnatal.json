@@ -59,10 +59,10 @@
     "last_developed_day": 270
   },
   "needs": {
-    "hunger": 0.38,
-    "fatigue": 0.29000000000000004,
-    "heldness": 0.75,
-    "safety": 0.842
+    "hunger": 0.56,
+    "fatigue": 0.43000000000000005,
+    "heldness": 0.65,
+    "safety": 0.8346399999999999
   },
   "desires": [],
   "last_care": {},
@@ -73,10 +73,16 @@
     "comfort": 0
   },
   "answer_count": 0,
-  "sessions": 1,
+  "sessions": 2,
   "desire_history": [
     {
       "timestamp": "2026-12-13T02:21:24.671545",
+      "desires": [],
+      "answered_actions": [],
+      "remaining": []
+    },
+    {
+      "timestamp": "2026-12-14T02:12:04.545006",
       "desires": [],
       "answered_actions": [],
       "remaining": []
