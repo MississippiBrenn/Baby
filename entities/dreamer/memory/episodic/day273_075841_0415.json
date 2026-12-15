@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-15T07:58:41.041519",
+  "gestation_day": 273,
+  "trimester": 0,
+  "tags": [
+    "postnatal",
+    "desires",
+    "care",
+    "day_273"
+  ],
+  "content": {
+    "type": "postnatal_care",
+    "gestation_day_at_birth": 271,
+    "needs": {
+      "hunger": 0.0,
+      "fatigue": 0.5700000000000001,
+      "heldness": 0.55,
+      "safety": 0.8278688
+    },
+    "desires_before": [
+      {
+        "need": "hunger",
+        "action": "feed",
+        "level": 0.74,
+        "threshold": 0.6
+      }
+    ],
+    "care_responses": [
+      {
+        "action": "feed",
+        "before": {
+          "hunger": 0.74,
+          "fatigue": 0.5700000000000001,
+          "heldness": 0.55,
+          "safety": 0.8278688
+        },
+        "after": {
+          "hunger": 0.0,
+          "fatigue": 0.5700000000000001,
+          "heldness": 0.55,
+          "safety": 0.8278688
+        },
+        "satisfaction": 0.74,
+        "timestamp": "2026-12-15T07:58:41.041494",
+        "desire": {
+          "need": "hunger",
+          "action": "feed",
+          "level": 0.74,
+          "threshold": 0.6
+        }
+      }
+    ],
+    "desires_remaining": [],
+    "care_counts": {
+      "feed": 1,
+      "hold": 0,
+      "sleep": 0,
+      "comfort": 0
+    }
+  }
+}
