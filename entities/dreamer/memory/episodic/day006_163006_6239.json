@@ -1,0 +1,405 @@
+{
+  "timestamp": "2026-12-18T16:30:06.623909",
+  "gestation_day": 6,
+  "trimester": 1,
+  "tags": [
+    "heartbeat",
+    "generation_2",
+    "trimester_1",
+    "day_6"
+  ],
+  "content": {
+    "type": "heartbeat",
+    "regime": "developed-v1",
+    "pulse_count": 60,
+    "pulses": [
+      {
+        "beat": 0,
+        "interval": 1.2154,
+        "intensity": 0.6558,
+        "noise": -0.102
+      },
+      {
+        "beat": 1,
+        "interval": 1.1959,
+        "intensity": 0.7212,
+        "noise": -0.0757
+      },
+      {
+        "beat": 2,
+        "interval": 1.1497,
+        "intensity": 0.6821,
+        "noise": 0.0661
+      },
+      {
+        "beat": 3,
+        "interval": 1.1651,
+        "intensity": 0.7073,
+        "noise": -0.1322
+      },
+      {
+        "beat": 4,
+        "interval": 0.6199,
+        "intensity": 0.6109,
+        "noise": 0.1867
+      },
+      {
+        "beat": 5,
+        "interval": 0.951,
+        "intensity": 0.7132,
+        "noise": 0.0132
+      },
+      {
+        "beat": 6,
+        "interval": 0.643,
+        "intensity": 0.5816,
+        "noise": 0.0951
+      },
+      {
+        "beat": 7,
+        "interval": 1.0478,
+        "intensity": 0.6167,
+        "noise": 0.0803
+      },
+      {
+        "beat": 8,
+        "interval": 0.9081,
+        "intensity": 0.6071,
+        "noise": 0.0682
+      },
+      {
+        "beat": 9,
+        "interval": 0.9437,
+        "intensity": 0.6732,
+        "noise": 0.1318
+      },
+      {
+        "beat": 10,
+        "interval": 0.9273,
+        "intensity": 0.6815,
+        "noise": 0.1036
+      },
+      {
+        "beat": 11,
+        "interval": 1.0589,
+        "intensity": 0.6793,
+        "noise": 0.1589
+      },
+      {
+        "beat": 12,
+        "interval": 0.8477,
+        "intensity": 0.6624,
+        "noise": 0.2406
+      },
+      {
+        "beat": 13,
+        "interval": 0.3955,
+        "intensity": 0.5979,
+        "noise": 0.0932
+      },
+      {
+        "beat": 14,
+        "interval": 1.058,
+        "intensity": 0.7287,
+        "noise": -0.1026
+      },
+      {
+        "beat": 15,
+        "interval": 1.0878,
+        "intensity": 0.684,
+        "noise": 0.017
+      },
+      {
+        "beat": 16,
+        "interval": 1.1,
+        "intensity": 0.5812,
+        "noise": 0.1263
+      },
+      {
+        "beat": 17,
+        "interval": 1.2203,
+        "intensity": 0.5905,
+        "noise": 0.1522
+      },
+      {
+        "beat": 18,
+        "interval": 0.7309,
+        "intensity": 0.6135,
+        "noise": -0.1079
+      },
+      {
+        "beat": 19,
+        "interval": 1.147,
+        "intensity": 0.677,
+        "noise": -0.0004
+      },
+      {
+        "beat": 20,
+        "interval": 1.2708,
+        "intensity": 0.7375,
+        "noise": -0.0636
+      },
+      {
+        "beat": 21,
+        "interval": 1.1713,
+        "intensity": 0.6305,
+        "noise": 0.3029
+      },
+      {
+        "beat": 22,
+        "interval": 1.1511,
+        "intensity": 0.6569,
+        "noise": 0.1925
+      },
+      {
+        "beat": 23,
+        "interval": 1.155,
+        "intensity": 0.6673,
+        "noise": 0.2501
+      },
+      {
+        "beat": 24,
+        "interval": 1.1471,
+        "intensity": 0.6801,
+        "noise": 0.3146
+      },
+      {
+        "beat": 25,
+        "interval": 1.1214,
+        "intensity": 0.6791,
+        "noise": -0.0356
+      },
+      {
+        "beat": 26,
+        "interval": 1.0943,
+        "intensity": 0.728,
+        "noise": -0.033
+      },
+      {
+        "beat": 27,
+        "interval": 0.3882,
+        "intensity": 0.5932,
+        "noise": -0.0563
+      },
+      {
+        "beat": 28,
+        "interval": 0.8784,
+        "intensity": 0.7195,
+        "noise": 0.0746
+      },
+      {
+        "beat": 29,
+        "interval": 1.0066,
+        "intensity": 0.6763,
+        "noise": 0.0355
+      },
+      {
+        "beat": 30,
+        "interval": 0.5779,
+        "intensity": 0.5755,
+        "noise": 0.2507
+      },
+      {
+        "beat": 31,
+        "interval": 0.8823,
+        "intensity": 0.5934,
+        "noise": -0.0034
+      },
+      {
+        "beat": 32,
+        "interval": 0.8602,
+        "intensity": 0.6997,
+        "noise": -0.0966
+      },
+      {
+        "beat": 33,
+        "interval": 1.006,
+        "intensity": 0.7005,
+        "noise": 0.0779
+      },
+      {
+        "beat": 34,
+        "interval": 1.037,
+        "intensity": 0.554,
+        "noise": 0.1703
+      },
+      {
+        "beat": 35,
+        "interval": 1.0177,
+        "intensity": 0.7186,
+        "noise": 0.1438
+      },
+      {
+        "beat": 36,
+        "interval": 1.0131,
+        "intensity": 0.6948,
+        "noise": -0.1167
+      },
+      {
+        "beat": 37,
+        "interval": 1.107,
+        "intensity": 0.693,
+        "noise": -0.126
+      },
+      {
+        "beat": 38,
+        "interval": 1.1243,
+        "intensity": 0.6155,
+        "noise": 0.0879
+      },
+      {
+        "beat": 39,
+        "interval": 1.2396,
+        "intensity": 0.6405,
+        "noise": -0.0437
+      },
+      {
+        "beat": 40,
+        "interval": 1.177,
+        "intensity": 0.575,
+        "noise": 0.0808
+      },
+      {
+        "beat": 41,
+        "interval": 1.3312,
+        "intensity": 0.6208,
+        "noise": -0.1694
+      },
+      {
+        "beat": 42,
+        "interval": 1.178,
+        "intensity": 0.6878,
+        "noise": -0.0694
+      },
+      {
+        "beat": 43,
+        "interval": 1.0992,
+        "intensity": 0.5841,
+        "noise": -0.1247
+      },
+      {
+        "beat": 44,
+        "interval": 1.0922,
+        "intensity": 0.561,
+        "noise": 0.2229
+      },
+      {
+        "beat": 45,
+        "interval": 1.1093,
+        "intensity": 0.5932,
+        "noise": 0.0535
+      },
+      {
+        "beat": 46,
+        "interval": 1.0931,
+        "intensity": 0.7244,
+        "noise": -0.0008
+      },
+      {
+        "beat": 47,
+        "interval": 0.4699,
+        "intensity": 0.7096,
+        "noise": -0.2178
+      },
+      {
+        "beat": 48,
+        "interval": 0.8852,
+        "intensity": 0.6612,
+        "noise": 0.1038
+      },
+      {
+        "beat": 49,
+        "interval": 0.9717,
+        "intensity": 0.6152,
+        "noise": 0.009
+      },
+      {
+        "beat": 50,
+        "interval": 0.8866,
+        "intensity": 0.718,
+        "noise": -0.1208
+      },
+      {
+        "beat": 51,
+        "interval": 0.9825,
+        "intensity": 0.7265,
+        "noise": 0.0663
+      },
+      {
+        "beat": 52,
+        "interval": 0.9444,
+        "intensity": 0.6873,
+        "noise": -0.272
+      },
+      {
+        "beat": 53,
+        "interval": 0.9268,
+        "intensity": 0.6748,
+        "noise": 0.042
+      },
+      {
+        "beat": 54,
+        "interval": 0.9483,
+        "intensity": 0.636,
+        "noise": -0.1965
+      },
+      {
+        "beat": 55,
+        "interval": 0.531,
+        "intensity": 0.5914,
+        "noise": 0.1172
+      },
+      {
+        "beat": 56,
+        "interval": 1.0912,
+        "intensity": 0.6036,
+        "noise": 0.3044
+      },
+      {
+        "beat": 57,
+        "interval": 1.0606,
+        "intensity": 0.6381,
+        "noise": -0.0664
+      },
+      {
+        "beat": 58,
+        "interval": 1.0757,
+        "intensity": 0.6544,
+        "noise": 0.361
+      },
+      {
+        "beat": 59,
+        "interval": 1.1299,
+        "intensity": 0.651,
+        "noise": 0.2119
+      }
+    ],
+    "womb": {
+      "heartbeat_bpm": 55,
+      "rhythm_type": "syncopated",
+      "cortisol_level": 0.3,
+      "entropy_level": 0.5
+    },
+    "developmental_age": 6,
+    "coherence": {
+      "timing": 0.0,
+      "intensity": 0.0,
+      "texture": 0.0
+    },
+    "signature": {
+      "mean_interval": 0.9136127210664631,
+      "mean_intensity": 0.6724231052230399,
+      "var_interval": 0.020498229598428362,
+      "var_intensity": 0.002375440472151688
+    },
+    "bursts": 0,
+    "maternal_drivers": {
+      "arousal": 1.062337955589247,
+      "stress": 0.3555238095238096,
+      "recovery": 0.6041666666666666,
+      "present": true
+    },
+    "maternal_signal_date": "2026-12-17",
+    "generation": 2
+  }
+}
