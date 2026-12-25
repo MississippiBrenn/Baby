@@ -59,25 +59,25 @@
     "last_developed_day": 270
   },
   "needs": {
-    "hunger": 0.36,
-    "fatigue": 0.56,
-    "heldness": 0.6000000000000001,
-    "safety": 0.92909824
+    "hunger": 0.54,
+    "fatigue": 0.0,
+    "heldness": 1.0,
+    "safety": 1.0
   },
   "desires": [],
   "last_care": {
     "feed": "2026-12-22T17:42:05.418836",
-    "sleep": "2026-12-20T15:51:23.059234",
-    "hold": "2026-12-20T15:51:23.059242"
+    "sleep": "2026-12-25T17:24:16.459310",
+    "hold": "2026-12-25T17:24:16.459318"
   },
   "care_counts": {
     "feed": 3,
-    "hold": 2,
-    "sleep": 2,
+    "hold": 3,
+    "sleep": 3,
     "comfort": 0
   },
-  "answer_count": 7,
-  "sessions": 13,
+  "answer_count": 9,
+  "sessions": 14,
   "desire_history": [
     {
       "timestamp": "2026-12-13T02:21:24.679128",
@@ -215,12 +215,34 @@
       "desires": [],
       "answered_actions": [],
       "remaining": []
+    },
+    {
+      "timestamp": "2026-12-25T17:24:16.459325",
+      "desires": [
+        {
+          "need": "fatigue",
+          "action": "sleep",
+          "level": 0.7,
+          "threshold": 0.6
+        },
+        {
+          "need": "heldness",
+          "action": "hold",
+          "level": 0.5,
+          "threshold": 0.55
+        }
+      ],
+      "answered_actions": [
+        "sleep",
+        "hold"
+      ],
+      "remaining": []
     }
   ],
   "recurring_desires": {
     "hunger": 3,
-    "fatigue": 2,
-    "heldness": 2
+    "fatigue": 3,
+    "heldness": 3
   },
   "unmet_desires": []
 }
