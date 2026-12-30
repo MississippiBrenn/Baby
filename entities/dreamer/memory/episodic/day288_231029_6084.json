@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-12-30T23:10:29.608423",
+  "gestation_day": 288,
+  "trimester": 0,
+  "tags": [
+    "postnatal",
+    "desires",
+    "care",
+    "day_288"
+  ],
+  "content": {
+    "type": "postnatal_care",
+    "gestation_day_at_birth": 271,
+    "needs": {
+      "hunger": 0.0,
+      "fatigue": 0.0,
+      "heldness": 1.0,
+      "safety": 1.0
+    },
+    "desires_before": [
+      {
+        "need": "hunger",
+        "action": "feed",
+        "level": 0.72,
+        "threshold": 0.6
+      },
+      {
+        "need": "fatigue",
+        "action": "sleep",
+        "level": 0.7,
+        "threshold": 0.6
+      },
+      {
+        "need": "heldness",
+        "action": "hold",
+        "level": 0.5,
+        "threshold": 0.55
+      }
+    ],
+    "care_responses": [
+      {
+        "action": "feed",
+        "before": {
+          "hunger": 0.72,
+          "fatigue": 0.7000000000000001,
+          "heldness": 0.5000000000000001,
+          "safety": 0.9147703808
+        },
+        "after": {
+          "hunger": 0.0,
+          "fatigue": 0.7000000000000001,
+          "heldness": 0.5000000000000001,
+          "safety": 0.9147703808
+        },
+        "satisfaction": 0.72,
+        "timestamp": "2026-12-30T23:10:29.608388",
+        "desire": {
+          "need": "hunger",
+          "action": "feed",
+          "level": 0.72,
+          "threshold": 0.6
+        }
+      },
+      {
+        "action": "sleep",
+        "before": {
+          "hunger": 0.0,
+          "fatigue": 0.7000000000000001,
+          "heldness": 0.5000000000000001,
+          "safety": 0.9147703808
+        },
+        "after": {
+          "hunger": 0.0,
+          "fatigue": 0.0,
+          "heldness": 0.5000000000000001,
+          "safety": 0.9147703808
+        },
+        "satisfaction": 0.7,
+        "timestamp": "2026-12-30T23:10:29.608401",
+        "desire": {
+          "need": "fatigue",
+          "action": "sleep",
+          "level": 0.7,
+          "threshold": 0.6
+        }
+      },
+      {
+        "action": "hold",
+        "before": {
+          "hunger": 0.0,
+          "fatigue": 0.0,
+          "heldness": 0.5000000000000001,
+          "safety": 0.9147703808
+        },
+        "after": {
+          "hunger": 0.0,
+          "fatigue": 0.0,
+          "heldness": 1.0,
+          "safety": 1.0
+        },
+        "satisfaction": 0.5852,
+        "timestamp": "2026-12-30T23:10:29.608409",
+        "desire": {
+          "need": "heldness",
+          "action": "hold",
+          "level": 0.5,
+          "threshold": 0.55
+        }
+      }
+    ],
+    "desires_remaining": [],
+    "care_counts": {
+      "feed": 5,
+      "hold": 4,
+      "sleep": 4,
+      "comfort": 0
+    }
+  }
+}
